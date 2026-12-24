@@ -45,6 +45,41 @@ body:
     validations:
       required: true
 
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Low
+        - Medium
+        - High
+        - Critical
+    validations:
+      required: false
+
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Complexity
+      description: Estimated implementation complexity (optional, for engineering tracking).
+      options:
+        - Low
+        - Low-Medium
+        - Medium
+        - Medium-High
+        - High
+    validations:
+      required: false
+
+  - type: input
+    id: area
+    attributes:
+      label: Area
+      description: Affected component(s) or subsystem(s).
+      placeholder: e.g. dns, application, windows, policy
+    validations:
+      required: false
+
   - type: input
     id: version
     attributes:
